@@ -1,32 +1,161 @@
-Privacy Policy – Munzur Mobil
+# Munzur Mobil – Gizlilik Politikası
 
-Munzur Mobil uygulaması, kullanıcılarına daha iyi hizmet sunabilmek amacıyla bazı kişisel verileri toplamaktadır.
+**Son güncelleme: 2 Aralık 2026**
 
-Toplanan Veriler:
+## 1. Genel Bilgilendirme
 
-Ad Soyad
-E-posta adresi
-Verilerin Kullanım Amaçları: Toplanan veriler aşağıdaki amaçlarla kullanılmaktadır:
+Munzur Mobil, üniversite öğrencilerinin, akademik ve idari personelin ve ziyaretçilerin üniversite hizmetlerine kolay erişimini sağlamak amacıyla geliştirilmiş bir mobil uygulamadır.
 
-Kullanıcı kimlik doğrulama işlemleri
-Uygulama içi hizmetlerin sağlanması
-Kullanıcı deneyiminin iyileştirilmesi
-Veri Paylaşımı: Munzur Mobil uygulaması, kullanıcı verilerini üçüncü taraflarla paylaşmaz. Ancak yasal zorunluluklar doğrultusunda yetkili kurumlarla paylaşım yapılabilir.
+Bu gizlilik politikası, Munzur Mobil uygulamasının Android ve iOS sürümleri kapsamında kişisel verilerin toplanması, işlenmesi, saklanması, korunması ve silinmesine ilişkin esasları açıklamaktadır.
 
-Veri Saklama: Kullanıcı verileri güvenli sunucularda saklanmakta olup, yalnızca gerekli olduğu süre boyunca muhafaza edilir.
+## 2. Toplanan ve İşlenen Veriler
 
-Güvenlik: Kullanıcı verilerinin güvenliği bizim için önemlidir. Bu nedenle veriler uygun teknik ve idari önlemlerle korunmaktadır.
+Uygulamanın kullanılan özelliklerine bağlı olarak aşağıdaki bilgiler işlenebilir:
 
-Çocukların Gizliliği: Munzur Mobil uygulaması 13 yaş altındaki çocuklara yönelik değildir ve bilerek çocuklardan veri toplamaz.
+- Ad ve soyad
+- Kurumsal e-posta adresi
+- Kullanıcı hesap kimliği
+- Öğrenci numarası
+- Öğrenci veya personel statüsü
+- Eğitim düzeyi
+- Fakülte, yüksekokul, bölüm ve birim bilgileri
+- Akademik unvan ve personel türü
+- İstihdam türü
+- Hesap oluşturma ve doğrulama bilgileri
+- Kimlik doğrulama ve uygulama güvenliği için gerekli teknik bilgiler
 
-Kullanıcı Hakları: Kullanıcılar, kendilerine ait verilerin silinmesini veya güncellenmesini talep edebilir.
+Firebase Authentication ve Firebase App Check hizmetleri kapsamında IP adresi, uygulama bilgileri, doğrulama belirteçleri ve güvenlik amaçlı teknik bilgiler işlenebilir.
 
-Hesap Silme
-Kullanıcılar hesaplarının silinmesini talep etmek için aşağıdaki e-posta adreslerinden bizimle iletişime geçebilir:
+## 3. Verilerin Kullanım Amaçları
 
-anilutku@msn.com
-anilutku@munzur.edu.tr
+Kişisel veriler aşağıdaki amaçlarla işlenmektedir:
 
-Talep edilen hesap ve ilişkili veriler makul süre içerisinde silinir.
+- Kullanıcı hesabının oluşturulması ve yönetilmesi
+- Kimlik ve e-posta doğrulama işlemlerinin gerçekleştirilmesi
+- Akademik ve idari hizmetlerin kişiselleştirilmesi
+- Kullanıcıya uygun ders ve sınav programlarının sunulması
+- Akademik takvim, duyuru ve hatırlatmaların gösterilmesi
+- Uygulama güvenliğinin sağlanması
+- Yetkisiz erişimin ve kötüye kullanımın önlenmesi
+- Uygulama işlevlerinin sağlanması
 
-İletişim: Herhangi bir soru veya talep için aşağıdaki e-posta adreslerinden bize ulaşabilirsiniz: anilutku@msn.com anilutku@munzur.edu.tr
+## 4. Mikrofon İzni ve Sesli Asistan
+
+Munzur Mobil, kullanıcıların sesli soru sorabilmesini sağlamak amacıyla mikrofon erişim izni isteyebilir.
+
+Mikrofon, kullanıcının sesli asistan özelliğini kullanmayı tercih etmesi ve gerekli izinleri vermesi durumunda kullanılır.
+
+Konuşmanın metne dönüştürülmesi, cihazın işletim sistemi tarafından sağlanan konuşma tanıma hizmetleri aracılığıyla gerçekleştirilir. Kullanılan cihaz, işletim sistemi ve hizmet sağlayıcısına bağlı olarak ses verileri konuşma tanıma amacıyla ilgili hizmet sağlayıcısının sunucularında işlenebilir.
+
+Munzur Mobil, ses kayıtlarını kendi Firebase veri tabanında saklamaz ve reklam amacıyla kullanmaz.
+
+Kullanıcılar mikrofon iznini cihaz ayarlarından kaldırabilir ve asistanı yazılı olarak kullanmaya devam edebilir.
+
+Sesli yanıtlar, cihazın metinden konuşmaya dönüştürme hizmetleri kullanılarak oluşturulur.
+
+## 5. Akıllı Üniversite Asistanı
+
+Uygulamadaki akıllı üniversite asistanı; üniversitenin resmî duyuruları, akademik takvimi, ders programları ve diğer erişilebilir kurumsal içeriklerden yararlanarak kullanıcı sorularını yanıtlar.
+
+Asistanın temel soru değerlendirme ve yanıt oluşturma işlemleri uygulama içerisinde gerçekleştirilir. Kullanıcı soruları harici üretken yapay zekâ API'lerine gönderilmez.
+
+Konuşma tanıma ve seslendirme hizmetlerinin veri işleme koşulları ilgili işletim sistemi ve hizmet sağlayıcısına bağlıdır.
+
+## 6. Misafir Kullanıcı Modu
+
+Kullanıcılar hesap oluşturmadan misafir modunda herkese açık üniversite içeriklerine erişebilir.
+
+Kişiselleştirilmiş akademik hizmetler ve kullanıcı hesabına bağlı özellikler için oturum açılması gerekebilir.
+
+Misafir kullanımında da uygulamanın çalışması ve güvenliği için gerekli teknik veriler ilgili hizmet sağlayıcıları tarafından işlenebilir.
+
+## 7. Üçüncü Taraf Hizmetleri ve Veri Aktarımı
+
+Munzur Mobil aşağıdaki altyapı ve işletim sistemi hizmetlerinden yararlanmaktadır:
+
+- Firebase Authentication
+- Cloud Firestore
+- Firebase App Check
+- Google Play Integrity
+- Apple App Attest
+- Android ve iOS konuşma tanıma hizmetleri
+- Android ve iOS metinden konuşmaya dönüştürme hizmetleri
+
+Bu hizmetler, uygulamanın çalışması, kullanıcı doğrulaması, veri saklama ve güvenlik işlemleri için gerekli bilgileri işleyebilir.
+
+Kişisel veriler reklam veya pazarlama amacıyla satılmaz.
+
+Yasal zorunluluklar kapsamında yetkili kurumlara bilgi aktarımı yapılabilir.
+
+Hizmet sağlayıcılarının altyapısına bağlı olarak veriler Türkiye dışındaki sunucularda da işlenebilir.
+
+İlgili hizmet sağlayıcılarının gizlilik politikalarına aşağıdaki adreslerden ulaşılabilir:
+
+- Google Gizlilik Politikası: https://policies.google.com/privacy
+- Firebase Gizlilik ve Güvenlik: https://firebase.google.com/support/privacy
+- Apple Gizlilik Politikası: https://www.apple.com/legal/privacy/
+
+## 8. Harici İnternet Bağlantıları
+
+Uygulama içerisinde üniversitenin resmî web sayfalarına, akademik belgelere ve üçüncü taraf hizmetlerine yönlendiren bağlantılar bulunabilir.
+
+Harici internet sitelerinin veri işleme uygulamaları ilgili sitelerin kendi gizlilik politikalarına tabidir.
+
+## 9. Veri Saklama ve Güvenlik
+
+Kullanıcı hesabı ve ilişkili profil bilgileri, hesap aktif olduğu ve hizmetlerin sağlanması için gerekli olduğu süre boyunca saklanır.
+
+Verilerin korunması amacıyla kimlik doğrulama, erişim kontrolü, şifreli iletişim ve uygulama doğrulama mekanizmalarından yararlanılır.
+
+Hesap silme işlemi sonrasında ilgili kullanıcı hesabı ve uygulamaya ait sunucu tarafındaki profil bilgileri silinir. Hizmet sağlayıcılarının yedekleme süreçleri, güvenlik kayıtları ve yasal saklama yükümlülükleri kapsamında bazı teknik verilerin tamamen kaldırılması ek süre gerektirebilir.
+
+## 10. HESAP VE KİŞİSEL VERİLERİN SİLİNMESİ
+
+Kullanıcılar Munzur Mobil hesaplarının ve ilişkili kişisel verilerinin silinmesini iki yöntemle talep edebilir.
+
+### A. Uygulama içerisinden hesap silme
+
+1. Munzur Mobil uygulamasında oturum açın.
+2. Profil veya Bana Özel bölümüne girin.
+3. Hesabımı Sil seçeneğini açın.
+4. Kimlik doğrulama ve onay işlemlerini tamamlayın.
+
+Hesap silme işlemi kapsamında Firebase Authentication hesabı ve Cloud Firestore üzerinde saklanan ilişkili kullanıcı profili silinir.
+
+Bu işlem geri alınamaz.
+
+### B. Uygulamayı yüklemeden hesap silme talebi
+
+Uygulamaya erişemeyen veya uygulamayı cihazından kaldırmış olan kullanıcılar aşağıdaki e-posta adreslerinden birine hesap silme talebi gönderebilir:
+
+- anilutku@munzur.edu.tr
+- anilutku@msn.com
+
+E-posta konusu: Munzur Mobil Hesap Silme Talebi
+
+Talep içerisinde hesabın kayıtlı e-posta adresi ve hesap silme isteği belirtilmelidir. Güvenlik amacıyla hesap sahipliğinin doğrulanması istenebilir.
+
+Kullanıcılardan e-posta yoluyla hesap şifrelerini göndermeleri istenmez.
+
+Doğrulanan talepler makul süre içerisinde işleme alınır ve ilgili kullanıcı hesabı ile ilişkili kişisel veriler silinir. Yasal olarak saklanması gereken bilgiler ve hizmet sağlayıcılarının teknik saklama süreçleri bu kapsamda ayrıca değerlendirilir.
+
+## 11. Kullanıcı Hakları
+
+Kullanıcılar, yürürlükteki kişisel verilerin korunması mevzuatı kapsamında kişisel verilerinin işlenmesi hakkında bilgi alma, hatalı verilerin düzeltilmesini isteme ve gerekli koşullar altında kişisel verilerinin silinmesini talep etme haklarına sahiptir.
+
+Bu haklara ilişkin talepler aşağıdaki iletişim adreslerine gönderilebilir.
+
+## 12. Çocukların Gizliliği
+
+Munzur Mobil öncelikli olarak üniversite öğrencilerine, üniversite personeline ve ziyaretçilere yöneliktir. Uygulama 13 yaşından küçük çocuklara yönelik olarak tasarlanmamıştır.
+
+## 13. Gizlilik Politikası Değişiklikleri
+
+Uygulama özelliklerinde, kullanılan hizmetlerde veya ilgili mevzuatta meydana gelen değişiklikler doğrultusunda bu gizlilik politikası güncellenebilir.
+
+## 14. İletişim
+
+Gizlilik, kişisel verilerin korunması ve hesap silme işlemleriyle ilgili soru ve talepleriniz için:
+
+- anilutku@munzur.edu.tr
+- anilutku@msn.com
